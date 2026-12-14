@@ -1,0 +1,381 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1718787349976-1
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: person_rest_pkey
+                  name: id
+                  startWith: 7
+                  type: BIGINT
+              - column:
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: created_who
+                  type: VARCHAR(255)
+              - column:
+                  name: password
+                  type: VARCHAR(255)
+              - column:
+                  name: role
+                  type: VARCHAR(255)
+              - column:
+                  name: updated_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: username
+                  type: VARCHAR(100)
+            tableName: person_rest
+  - changeSet:
+      id: 1718787349976-2
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  name: employee_id
+                  type: INTEGER
+              - column:
+                  name: first_name
+                  type: VARCHAR(50)
+              - column:
+                  name: last_name
+                  type: VARCHAR(50)
+              - column:
+                  name: device_serial
+                  type: VARCHAR(15)
+              - column:
+                  name: salary
+                  type: INTEGER
+            tableName: employees
+  - changeSet:
+      id: 1718787349976-3
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: person_security_pkey
+                  name: id
+                  startWith: 3
+                  type: BIGINT
+              - column:
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: created_who
+                  type: VARCHAR(255)
+              - column:
+                  name: password
+                  type: VARCHAR(255)
+              - column:
+                  name: role
+                  type: VARCHAR(255)
+              - column:
+                  name: updated_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: username
+                  type: VARCHAR(100)
+            tableName: person_security
+  - changeSet:
+      id: 1718787349976-4
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: actor_pkey
+                  name: id
+                  type: INTEGER
+              - column:
+                  constraints:
+                    nullable: false
+                  name: name
+                  type: VARCHAR(255)
+              - column:
+                  name: age
+                  type: INTEGER
+            tableName: actor
+  - changeSet:
+      id: 1718787349976-5
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: movie_pkey
+                  name: id
+                  type: INTEGER
+              - column:
+                  constraints:
+                    nullable: false
+                  name: name
+                  type: VARCHAR(255)
+              - column:
+                  name: year_of_production
+                  type: INTEGER
+            tableName: movie
+  - changeSet:
+      id: 1718787349976-6
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: person1_pkey
+                  name: id
+                  type: INTEGER
+              - column:
+                  constraints:
+                    nullable: false
+                  name: name
+                  type: VARCHAR(255)
+              - column:
+                  name: age
+                  type: INTEGER
+            tableName: person1
+  - changeSet:
+      id: 1718787349976-7
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: person_pkey
+                  name: id
+                  type: INTEGER
+              - column:
+                  constraints:
+                    nullable: false
+                  name: name
+                  type: VARCHAR(255)
+              - column:
+                  name: age
+                  type: INTEGER
+            tableName: person
+  - changeSet:
+      id: 1718787349976-8
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: passport_pkey
+                  name: id
+                  type: INTEGER
+              - column:
+                  name: person1_id
+                  type: INTEGER
+              - column:
+                  constraints:
+                    nullable: false
+                  name: passport_number
+                  type: INTEGER
+            tableName: passport
+  - changeSet:
+      id: 1718787349976-9
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createIndex:
+            columns:
+              - column:
+                  name: salary
+            indexName: salary
+            tableName: employees
+  - changeSet:
+      id: 1718787349976-10
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createIndex:
+            columns:
+              - column:
+                  name: device_serial
+            indexName: device_serial
+            tableName: employees
+            unique: true
+  - changeSet:
+      id: 1718787349976-11
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createIndex:
+            columns:
+              - column:
+                  name: last_name
+              - column:
+                  name: first_name
+            indexName: names
+            tableName: employees
+  - changeSet:
+      id: 1718787349976-12
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - addUniqueConstraint:
+            columnNames: name
+            constraintName: actor_name_key
+            tableName: actor
+  - changeSet:
+      id: 1718787349976-13
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - addUniqueConstraint:
+            columnNames: person1_id
+            constraintName: passport_person1_id_key
+            tableName: passport
+  - changeSet:
+      id: 1718787349976-14
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createSequence:
+            cacheSize: 1
+            cycle: false
+            dataType: bigint
+            incrementBy: 1
+            maxValue: 9223372036854775807
+            minValue: 1
+            sequenceName: person_seq
+            startValue: 1
+  - changeSet:
+      id: 1718787349976-15
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: actor_movie_pkey
+                  name: actor_id
+                  type: INTEGER
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: actor_movie_pkey
+                  name: movie_id
+                  type: INTEGER
+            tableName: actor_movie
+  - changeSet:
+      id: 1718787349976-16
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: item_pkey
+                  name: id
+                  type: INTEGER
+              - column:
+                  name: person_id
+                  type: INTEGER
+              - column:
+                  constraints:
+                    nullable: false
+                  name: item_name
+                  type: VARCHAR(255)
+            tableName: item
+  - changeSet:
+      id: 1718787349976-17
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - addForeignKeyConstraint:
+            baseColumnNames: actor_id
+            baseTableName: actor_movie
+            constraintName: actor_movie_actor_id_fkey
+            onDelete: NO ACTION
+            onUpdate: NO ACTION
+            referencedColumnNames: id
+            referencedTableName: actor
+  - changeSet:
+      id: 1718787349976-18
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - addForeignKeyConstraint:
+            baseColumnNames: movie_id
+            baseTableName: actor_movie
+            constraintName: actor_movie_movie_id_fkey
+            onDelete: NO ACTION
+            onUpdate: NO ACTION
+            referencedColumnNames: id
+            referencedTableName: movie
+  - changeSet:
+      id: 1718787349976-19
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - addForeignKeyConstraint:
+            baseColumnNames: person_id
+            baseTableName: item
+            constraintName: item_person_id_fkey
+            onDelete: SET NULL
+            onUpdate: NO ACTION
+            referencedColumnNames: id
+            referencedTableName: person
+  - changeSet:
+      id: 1718787349976-20
+      author: ????? (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - addForeignKeyConstraint:
+            baseColumnNames: person1_id
+            baseTableName: passport
+            constraintName: passport_person1_id_fkey
+            onDelete: CASCADE
+            onUpdate: NO ACTION
+            referencedColumnNames: id
+            referencedTableName: person1
+
